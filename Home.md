@@ -1,24 +1,91 @@
-# Android App Project Outline
+Android App Project Outline
 
-## Project Description
-This project will be an Android app designed to help users plan meals while following a diet. The app will allow users to organize meals for the day, keep track of food choices, and stay focused on calorie goals in a simple and convenient way.
+Project Description
 
-## Problem Addressed
-Many people struggle to stay consistent with dieting because meal planning can feel overwhelming or disorganized. This app is meant to make meal planning easier by giving users one place to organize meals and monitor daily intake.
+This project is an Android app that helps users plan meals and track their daily calories in a simple and organized way. This app will be easy to use and consistent, so that users can manage their meals in one place without extra hassle.
 
-## Platform
-The app will be developed for Android devices using Android Studio.
+---
 
-## Front-End / Back-End Support
-The front end will include the screens, meal entry forms, and tracking features the user interacts with.  
-The back end will handle app logic such as storing meals, calculating calorie totals, and managing daily meal plans.
+Problem Addressed
 
-## Functionality
-- Add meals for breakfast, lunch, dinner, and snacks
-- Track calories for each meal
-- View daily meal plans
-- View total daily calorie intake
-- Edit or remove meals as needed
+Sticking to a diet can be hard when meal planning feels overwhelming or messy. This app makes it easier by letting users quickly enter meals, track calories, and see their daily plan.
 
-## Design (Wireframes)
-The design will focus on a clean and simple layout. The main screens will allow users to enter meals, view daily plans, and track their calorie totals in an easy-to-read format.
+---
+
+Platform
+
+* Native Android application
+* Developed using Android Studio
+
+---
+
+Functionality
+
+* Add meals for breakfast, lunch, dinner, and snacks
+* Track calories for each meal
+* View daily meal plans
+* View total daily calorie intake
+* Edit or remove meals
+
+---
+
+Design (Wireframes Concept)
+
+The app will have a clean, simple layout that is easy to use. The main screens are:
+
+* Daily view screen showing meals and total calories
+* Meal entry screen for adding new meals
+* Simple navigation with minimal user friction
+
+---
+
+App Structure (Planned)
+
+Screens
+
+1. Main Screen (Daily View)
+  * Displays all meals for the day
+  * Shows total calories
+2. Add Meal Screen
+  * Input meal type
+  * Input food name
+  * Input calorie value
+  * Save meal
+3. Meal List / Management
+  * View all meals entered
+  * Edit or delete meals
+
+---
+
+Data Model (Planned)
+
+Each meal entry will include:
+
+* Meal ID
+* Meal name
+* Meal category (breakfast, lunch, dinner, snack)
+* Calories
+* Date
+
+---
+
+Module 2 Progress Update
+
+In Module 2, the project moved from the idea stage to the first steps of development.
+
+Updates include:
+
+* Confirmed Android Studio as the required development environment
+* Created the initial Android project
+* Refined app structure and functionality
+* Began organizing how screens and features will be implemented
+
+Because I had limited access to uCertify materials, I relied on the project instructions and my own planning to make progress.
+
+---
+
+Future Enhancements (Post-Project)
+
+* Improved UI/UX design
+* Additional tracking features (optional)
+* Potential expansion of functionality
