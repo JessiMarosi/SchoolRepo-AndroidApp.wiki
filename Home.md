@@ -89,3 +89,129 @@ Future Enhancements (Post-Project)
 * Improved UI/UX design
 * Additional tracking features (optional)
 * Potential expansion of functionality
+
+---
+
+# Meal Planning App – Wireframe Design
+
+## 1. Home Screen (Dashboard)
+
+**Purpose:** Central hub for navigation
+
+**Layout:**
+
+* App title at the top 
+* Weekly overview/summary to encourage progress
+* Buttons:
+  * Plan Meals
+  * Create/Edit/View Grocery List
+  * Save/View Recipes
+* Bottom navigation bar:
+  * Home | Planner | Grocery | Recipes | Settings
+
+**Functionality:**
+
+* Provides quick access to all major features
+* Displays a summary of the current week
+
+---
+
+## 2. Weekly Meal Planner Screen
+
+**Purpose:** Plan meals for each day
+
+**Layout:**
+
+* List of days (Monday–Sunday)
+* Each day includes:
+  * Breakfast
+  * Lunch
+  * Dinner
+* “+ Add Meal” option for each section
+
+**Functionality:**
+
+* Users can input or select meals
+* Meals can be reused or selected from saved recipes
+* Data connects to the grocery list automatically
+
+---
+
+## 3. Recipe Screen
+
+**Purpose:** View and manage recipes
+
+**Layout:**
+
+* Search bar at top
+* Scrollable list of recipes
+* Recipe cards include:
+  * Name
+  * Short description
+
+**Detailed View:**
+
+* Ingredients list
+* Step-by-step instructions
+
+**Functionality:**
+
+* Recipes can be selected during meal planning
+* Ingredients feed into grocery list generation
+
+---
+
+## 4. Grocery List Screen
+
+**Purpose:** Generate shopping list
+
+**Layout:**
+
+* Categorized sections:
+  * Produce
+  * Meat
+  * Dairy
+  * Pantry
+* Checkbox next to each item
+* Buttons:
+  * Clear List
+  * Regenerate List
+
+**Functionality:**
+
+* Automatically pulls ingredients from planned meals
+* Allows real-time item tracking while shopping
+
+---
+
+## 5. Navigation Structure
+
+* Persistent bottom navigation bar across all screens
+* Simple navigation flow:
+  * Home → Planner → Grocery → Recipes → Settings
+
+---
+
+## Alternative Wireframe (User Flow Design)
+
+**User Flow Steps:**
+
+1. User opens app → Home Screen
+2. Selects “Plan Meals”
+3. Adds meals for the week
+4. App generates grocery list automatically
+5. User views grocery list while shopping
+6. Checks off items in real-time
+
+---
+
+## Design Justification
+
+Improves usability by:
+
+* Keeping navigation simple and consistent
+* Reducing steps between planning and shopping
+* Connecting all features logically
+* Focusing on real-world use cases
+
+---
