@@ -199,3 +199,57 @@ Improves usability by:
 * Reducing steps between planning and shopping  
 * Connecting all features logically  
 * Focusing on real-world use cases  
+
+---
+
+## Module 5 Progress Update
+
+In Module 5, the project continued development by refining the app structure and preparing for implementation and repository updates.
+
+### Updates Include:
+- Reviewed and improved the overall app design and structure
+- Expanded wireframe details to better reflect user flow
+- Organized screens and navigation flow more clearly
+- Prepared project for GitHub repository updates
+- Continued planning for database integration and functionality implementation
+
+This phase focused on improving clarity, usability, and preparing the app for final development and submission.
+
+---
+
+## Version Changelog
+
+### Version 1.0 – Initial Concept (Module 1–2)
+- Created initial project idea (Meal Planning App)
+- Defined problem and solution
+- Selected Android Studio as development environment
+- Established core functionality (meal tracking, calorie tracking)
+- Designed basic app structure and data model
+
+---
+
+### Version 2.0 – Structure & Design (Module 3–4)
+- Expanded app functionality and features
+- Developed detailed wireframes
+- Defined navigation structure and user flow
+- Improved UI/UX planning
+- Organized screens (Home, Planner, Grocery, Recipes)
+
+---
+
+### Version 3.0 – Current Progress (Module 5)
+- Refined app layout and usability
+- Improved project organization and documentation
+- Prepared GitHub repository for updates
+- Structured app for easier implementation
+- Finalized planning for core features and navigation
+
+---
+
+### Version 4.0 – Future Updates (Module 6–8)
+- Implement full app functionality in Android Studio
+- Connect UI to backend/data storage (SQLite or similar)
+- Complete CRUD operations (add, edit, delete meals)
+- Finalize GitHub repository with working code
+- Update README with full project documentation
+- Prepare final submission
