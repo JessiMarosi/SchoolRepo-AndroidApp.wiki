@@ -1,255 +1,217 @@
-# Android App Project Outline
+# Android Meal Tracking App – DailyDish
 
 ## Project Description
 
-This project is an Android app that helps users plan meals and track their daily calories in a simple and organized way. This app will be easy to use and consistent, so that users can manage their meals in one place without extra hassle.
+DailyDish is a native Android application designed to help users track meals, nutrition, and daily intake in a simple and structured way. The app focuses on ease of use while providing meaningful insights into daily and long-term dietary habits.
+
+---
 
 ## Problem Addressed
 
-Sticking to a diet can be hard when meal planning feels overwhelming or messy. This app makes it easier by letting users quickly enter meals, track calories, and see their daily plan.
+Meal tracking is often inconsistent due to complexity, lack of structure, or poor user experience. DailyDish solves this by:
+
+* Providing a clean, simple interface
+* Allowing fast meal entry
+* Automatically calculating totals
+* Storing data by date for long-term tracking
+
+---
 
 ## Platform
 
-* Native Android application  
-* Developed using Android Studio  
-
-## Functionality
-
-* Add meals for breakfast, lunch, dinner, and snacks  
-* Track calories for each meal  
-* View daily meal plans  
-* View total daily calorie intake  
-* Edit or remove meals  
-
-## Design (Wireframes Concept)
-
-The app will have a clean, simple layout that is easy to use. The main screens are:
-
-* Daily view screen showing meals and total calories  
-* Meal entry screen for adding new meals  
-* Simple navigation with minimal user friction  
-
-## App Structure (Planned)
-
-### Screens
-
-**Main Screen (Daily View)**  
-Displays all meals for the day  
-Shows total calories  
-
-**Add Meal Screen**  
-Input meal type  
-Input food name  
-Input calorie value  
-Save meal  
-
-**Meal List / Management**  
-View all meals entered  
-Edit or delete meals  
-
-## Data Model (Planned)
-
-Each meal entry will include:
-
-* Meal ID  
-* Meal name  
-* Meal category (breakfast, lunch, dinner, snack)  
-* Calories  
-* Date  
-
-## Module 2 Progress Update
-
-In Module 2, the project moved from the idea stage to the first steps of development.
-
-Updates include:
-
-* Confirmed Android Studio as the required development environment  
-* Created the initial Android project  
-* Refined app structure and functionality  
-* Began organizing how screens and features will be implemented  
-
-Because I had limited access to uCertify materials, I relied on the project instructions and my own planning to make progress.
-
-## Future Enhancements (Post-Project)
-
-* Improved UI/UX design  
-* Additional tracking features (optional)  
-* Potential expansion of functionality  
+* Native Android Application
+* Developed using Android Studio
+* Language: Java
+* UI: XML Layouts
 
 ---
 
-# Meal Planning App – Wireframe Design
+## Core Functionality (Implemented)
 
-## 1. Home Screen (Dashboard)
+### Meal Management (CRUD)
 
-**Purpose:** Central hub for navigation
+* Add meals
+* Edit existing meals
+* Delete meals
 
-**Layout:**
+### Nutrition Tracking
 
-* App title at the top  
-* Weekly overview/summary to encourage progress  
-* Buttons:  
-  * Plan Meals  
-  * Create/Edit/View Grocery List  
-  * Save/View Recipes  
-* Bottom navigation bar:  
-  * Home | Planner | Grocery | Recipes | Settings  
+Each meal tracks:
 
-**Functionality:**
+* Calories
+* Protein (g)
+* Carbohydrates (g)
+* Sugar (g)
+* Fat (g)
+* Water (oz)
+* Soda (oz)
 
-* Provides quick access to all major features  
-* Displays a summary of the current week  
+### Daily Tracking
 
----
+* Meals are stored by date
+* Main screen displays **current day only**
+* Automatically calculates totals
 
-## 2. Weekly Meal Planner Screen
+### Statistics System
 
-**Purpose:** Plan meals for each day
+* Weekly totals
+* Monthly totals
+* Annual totals
 
-**Layout:**
+### Persistent Storage
 
-* List of days (Monday–Sunday)  
-* Each day includes:  
-  * Breakfast  
-  * Lunch  
-  * Dinner  
-* “+ Add Meal” option for each section  
-
-**Functionality:**
-
-* Users can input or select meals  
-* Meals can be reused or selected from saved recipes  
-* Data connects to the grocery list automatically  
+* Data is stored locally using **SharedPreferences**
+* Data persists between app sessions
 
 ---
 
-## 3. Recipe Screen
+## Application Structure
 
-**Purpose:** View and manage recipes
+### Activities
 
-**Layout:**
+**MainActivity**
 
-* Search bar at top  
-* Scrollable list of recipes  
-* Recipe cards include:  
-  * Name  
-  * Short description  
+* Displays daily totals
+* Displays meals for the current date
+* Navigation to Add/Edit and Statistics
 
-**Detailed View:**
+**AddMealActivity**
 
-* Ingredients list  
-* Step-by-step instructions  
+* Input form for meals
+* Supports both adding and editing
+* Includes cancel functionality
 
-**Functionality:**
+**StatisticsActivity**
 
-* Recipes can be selected during meal planning  
-* Ingredients feed into grocery list generation  
-
----
-
-## 4. Grocery List Screen
-
-**Purpose:** Generate shopping list
-
-**Layout:**
-
-* Categorized sections:  
-  * Produce  
-  * Meat  
-  * Dairy  
-  * Pantry  
-* Checkbox next to each item  
-* Buttons:  
-  * Clear List  
-  * Regenerate List  
-
-**Functionality:**
-
-* Automatically pulls ingredients from planned meals  
-* Allows real-time item tracking while shopping  
+* Displays weekly, monthly, and yearly totals
+* Includes navigation back to home
 
 ---
 
-## 5. Navigation Structure
+## UI / UX Design
 
-* Persistent bottom navigation bar across all screens  
-* Simple navigation flow:  
-  * Home → Planner → Grocery → Recipes → Settings  
+The application uses a clean, modern design with:
 
----
+* Card-style sections for readability
+* Clearly labeled input fields with units (g, oz)
+* Scrollable layouts for accessibility
+* Consistent button styling
+* Minimal navigation complexity
 
-## Alternative Wireframe (User Flow Design)
+### Design Goals
 
-**User Flow Steps:**
-
-1. User opens app → Home Screen  
-2. Selects “Plan Meals”  
-3. Adds meals for the week  
-4. App generates grocery list automatically  
-5. User views grocery list while shopping  
-6. Checks off items in real-time  
+* Reduce user friction
+* Improve clarity of nutritional data
+* Provide fast data entry
 
 ---
 
-## Design Justification
+## Data Model
 
-Improves usability by:
+Each meal includes:
 
-* Keeping navigation simple and consistent  
-* Reducing steps between planning and shopping  
-* Connecting all features logically  
-* Focusing on real-world use cases  
+* Meal Name
+* Category (Breakfast, Lunch, Dinner, Snack)
+* Calories
+* Protein
+* Carbs
+* Sugar
+* Fat
+* Water Intake
+* Soda Intake
+* Date
 
 ---
 
-## Module 5 Progress Update
+## Data Storage Approach
 
-In Module 5, the project continued development by refining the app structure and preparing for implementation and repository updates.
+Currently implemented using:
 
-### Updates Include:
-- Reviewed and improved the overall app design and structure
-- Expanded wireframe details to better reflect user flow
-- Organized screens and navigation flow more clearly
-- Prepared project for GitHub repository updates
-- Continued planning for database integration and functionality implementation
+### SharedPreferences
 
-This phase focused on improving clarity, usability, and preparing the app for final development and submission.
+* Stores meals as serialized data
+* Lightweight and efficient for local storage
+* Supports persistence across sessions
+
+### Future Upgrade Path
+
+* SQLite database integration
+* Structured querying for analytics
+* Potential cloud sync (GCP integration)
+
+---
+
+## Architecture Concepts (Jetpack Alignment)
+
+The app follows key Android architecture principles:
+
+* Separation of concerns (Activities per feature)
+* Lifecycle-aware design
+* Scalable structure for future expansion
+* Clear UI-to-data flow
+
+---
+
+## Wireframes vs Implementation
+
+Originally designed as a multi-screen planning system, the project evolved into a **fully functional daily tracking app**.
+
+### What Changed:
+
+* Focus shifted from planning → tracking + analytics
+* Added detailed nutrition tracking
+* Implemented real-time statistics
+* Simplified navigation for usability
 
 ---
 
 ## Version Changelog
 
-### Version 1.0 – Initial Concept (Module 1–2)
-- Created initial project idea (Meal Planning App)
-- Defined problem and solution
-- Selected Android Studio as development environment
-- Established core functionality (meal tracking, calorie tracking)
-- Designed basic app structure and data model
+### Version 1.0 – Concept
+
+* Defined app idea
+* Established problem and solution
+* Planned features and structure
+
+### Version 2.0 – Design
+
+* Created wireframes
+* Defined navigation and UI structure
+* Planned data model
+
+### Version 3.0 – Implementation
+
+* Built full Android application
+* Implemented CRUD operations
+* Added persistent storage
+* Added nutritional tracking
+* Added statistics (weekly/monthly/yearly)
+
+### Version 4.0 – Current
+
+* Improved UI/UX design
+* Added cancel/home navigation
+* Refined layout and usability
+* Prepared GitHub integration
 
 ---
 
-### Version 2.0 – Structure & Design (Module 3–4)
-- Expanded app functionality and features
-- Developed detailed wireframes
-- Defined navigation structure and user flow
-- Improved UI/UX planning
-- Organized screens (Home, Planner, Grocery, Recipes)
+## Future Enhancements
+
+* SQLite database implementation
+* Cloud sync using Google Cloud Platform (GCP)
+* User authentication
+* Recipe and grocery list integration
+* Data visualization (charts/graphs)
 
 ---
 
-### Version 3.0 – Current Progress (Module 5)
-- Refined app layout and usability
-- Improved project organization and documentation
-- Prepared GitHub repository for updates
-- Structured app for easier implementation
-- Finalized planning for core features and navigation
+## GitHub Repository
+
+https://github.com/JessiMarosi/SchoolRepo-AndroidApp
 
 ---
 
-### Version 4.0 – Future Updates (Module 6–8)
-- Implement full app functionality in Android Studio
-- Connect UI to backend/data storage (SQLite or similar)
-- Complete CRUD operations (add, edit, delete meals)
-- Finalize GitHub repository with working code
-- Update README with full project documentation
-- Prepare final submission
+## Summary
+
+DailyDish demonstrates how application design, data management, and user experience must work together to create a functional mobile application. The project evolved from a conceptual design into a working system that applies real-world development practices, including data persistence, modular architecture, and user-focused design.
