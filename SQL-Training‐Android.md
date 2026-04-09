@@ -12,7 +12,7 @@ This guide explains how databases (specifically SQLite) fit into Android develop
 
 At a basic level, apps need to remember things. But once you go beyond simple storage, databases become critical.
 
-In my app, I’m not just saving meals — I’m:
+In my app, I am:
 - Tracking them by **date**
 - Calculating **daily totals**
 - Generating **weekly, monthly, and yearly statistics**
@@ -132,7 +132,7 @@ So before you even build the database, your wireframes already define:
 
 ## Forensics + Databases (This Was Actually Interesting)
 
-Databases aren’t just for apps — they’re also used in **digital forensics**.
+Databases aren’t just for apps; they're also used in **digital forensics**.
 
 Why?
 
@@ -150,13 +150,13 @@ That means you could:
 - detect patterns  
 - reconstruct behavior  
 
-That’s exactly what forensic analysis does — just on a larger scale.
+That’s exactly what forensic analysis does, but just on a larger scale.
 
 ---
 
 ## Where GCP Comes In
 
-Right now everything is local, but if I wanted to scale this app:
+Right now, everything is local, but if I wanted to scale this app:
 
 I could use **Google Cloud Platform (GCP)** to:
 - store data in the cloud  
@@ -174,7 +174,7 @@ Example:
 
 What I learned from this:
 
-- Databases are not optional — they’re foundational  
+- Databases are not optional; they’re foundational  
 - UI design and data design are directly connected  
 - Planning for scalability early makes a huge difference  
 
