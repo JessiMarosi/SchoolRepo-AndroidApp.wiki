@@ -2,7 +2,7 @@
 
 ## Introduction
 
-For this project, I built an Android app called **DailyDish**, which helps users track meals, nutrition, and daily intake. While building it, I realized how important data storage really is — not just for saving data, but for making the app actually *useful*.
+For this project, I built an Android app called **DailyDish**, which helps users track meals, nutrition, and daily intake. While building it, I realized how important data storage really is, not just for saving data, but for making the app actually *useful*.
 
 This guide explains how databases (specifically SQLite) fit into Android development, using my app as a real example.
 
