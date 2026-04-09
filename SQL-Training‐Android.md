@@ -1,6 +1,6 @@
 # SQLite Training Guide (Using My DailyDish App)
 
-## 👋 Introduction
+## Introduction
 
 For this project, I built an Android app called **DailyDish**, which helps users track meals, nutrition, and daily intake. While building it, I realized how important data storage really is — not just for saving data, but for making the app actually *useful*.
 
@@ -8,7 +8,7 @@ This guide explains how databases (specifically SQLite) fit into Android develop
 
 ---
 
-## 🧠 Why Databases Matter in App Design
+## Why Databases Matter in App Design
 
 At a basic level, apps need to remember things. But once you go beyond simple storage, databases become critical.
 
@@ -26,9 +26,9 @@ Without a database (or database-like structure), you can’t:
 
 ---
 
-## ⚙️ What I’m Using vs What I *Should* Use
+## What I’m Using vs What I *Should* Use
 
-### ✅ Current Setup (What I built)
+### Current Setup (What I built)
 Right now, my app uses:
 - `SharedPreferences` (simple local storage)
 
@@ -39,10 +39,10 @@ This works because:
 
 ---
 
-### 🚀 Future Upgrade (What I designed for)
+### Future Upgrade (What I designed for)
 The app is structured so it can move to:
 
-👉 **SQLite**
+**SQLite**
 
 Why?
 - Better for structured data  
@@ -53,7 +53,7 @@ This follows Android’s recommended approach for data storage.
 
 ---
 
-## 🗄️ SQLite Basics (Simple Explanation)
+## SQLite Basics (Simple Explanation)
 
 SQLite is basically a **local database built into Android**.
 
@@ -63,7 +63,7 @@ Think of it like an Excel sheet:
 
 ---
 
-## 📊 Example: My App’s Data Model
+## Example: My App’s Data Model
 
 If I convert my app to SQLite, I’d use a table like this:
 
@@ -87,20 +87,20 @@ This lets me:
 
 ---
 
-## 🔁 CRUD Operations (How Apps Actually Work)
+## CRUD Operations (How Apps Actually Work)
 
 Every app that uses data relies on CRUD:
 
-### ➕ Create
+### Create
 Add a meal
 
-### 📖 Read
+### Read
 Display meals (daily view, stats)
 
-### ✏️ Update
+### Update
 Edit a meal
 
-### ❌ Delete
+### Delete
 Remove a meal
 
 In my app:
@@ -111,7 +111,7 @@ In my app:
 
 ---
 
-## 🎨 How UI (Wireframes) Connect to the Database
+## How UI (Wireframes) Connect to the Database
 
 This part clicked for me while building the app.
 
@@ -130,7 +130,7 @@ So before you even build the database, your wireframes already define:
 
 ---
 
-## 🧪 Forensics + Databases (This Was Actually Interesting)
+## Forensics + Databases (This Was Actually Interesting)
 
 Databases aren’t just for apps — they’re also used in **digital forensics**.
 
@@ -154,7 +154,7 @@ That’s exactly what forensic analysis does — just on a larger scale.
 
 ---
 
-## ☁️ Where GCP Comes In
+## Where GCP Comes In
 
 Right now everything is local, but if I wanted to scale this app:
 
@@ -170,7 +170,7 @@ Example:
 
 ---
 
-## 🧩 Final Thoughts
+## Final Thoughts
 
 What I learned from this:
 
@@ -182,7 +182,7 @@ My app started simple, but by structuring it correctly, it can easily evolve int
 
 ---
 
-## 🔗 Reference
+## Reference
 
 Android SQLite Training:  
 https://developer.android.com/training/data-storage/sqlite
