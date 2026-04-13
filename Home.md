@@ -1,8 +1,10 @@
 # Android Meal Tracking App – DailyDish
 
+---
+
 ## Project Description
 
-DailyDish is a native Android application designed to help users track meals, nutrition, and daily intake in a simple and structured way. The app focuses on ease of use while providing meaningful insights into daily and long-term dietary habits.
+DailyDish is a native Android application designed to help users track meals, nutrition, and daily dietary intake in a simple and structured way. The app focuses on ease of use while providing meaningful insights into short-term eating habits without unnecessarily storing excessive long-term personal data.
 
 ---
 
@@ -10,19 +12,20 @@ DailyDish is a native Android application designed to help users track meals, nu
 
 Meal tracking is often inconsistent due to complexity, lack of structure, or poor user experience. DailyDish solves this by:
 
-* Providing a clean, simple interface
-* Allowing fast meal entry
-* Automatically calculating totals
-* Storing data by date for long-term tracking
+- Providing a clean, simple interface  
+- Allowing fast meal entry  
+- Automatically calculating totals  
+- Organizing meals by date  
+- Limiting long-term data retention for privacy  
 
 ---
 
 ## Platform
 
-* Native Android Application
-* Developed using Android Studio
-* Language: Java
-* UI: XML Layouts
+- Native Android Application  
+- Developed using Android Studio  
+- Language: Java  
+- UI: XML Layouts  
 
 ---
 
@@ -30,38 +33,39 @@ Meal tracking is often inconsistent due to complexity, lack of structure, or poo
 
 ### Meal Management (CRUD)
 
-* Add meals
-* Edit existing meals
-* Delete meals
+- Add meals  
+- Edit existing meals  
+- Delete meals  
+
+---
 
 ### Nutrition Tracking
 
 Each meal tracks:
 
-* Calories
-* Protein (g)
-* Carbohydrates (g)
-* Sugar (g)
-* Fat (g)
-* Water (oz)
-* Soda (oz)
+- Calories  
+- Protein (g)  
+- Carbohydrates (g)  
+- Sugar (g)  
+- Fat (g)  
+- Water (oz)  
+- Soda (oz)  
+
+---
 
 ### Daily Tracking
 
-* Meals are stored by date
-* Main screen displays **current day only**
-* Automatically calculates totals
+- Meals are stored by date  
+- Main screen displays current day only  
+- Automatically calculates totals  
+
+---
 
 ### Statistics System
 
-* Weekly totals
-* Monthly totals
-* Annual totals
-
-### Persistent Storage
-
-* Data is stored locally using **SharedPreferences**
-* Data persists between app sessions
+- Weekly totals  
+- Monthly totals  
+- Annual totals  
 
 ---
 
@@ -69,22 +73,22 @@ Each meal tracks:
 
 ### Activities
 
-**MainActivity**
+#### MainActivity
 
-* Displays daily totals
-* Displays meals for the current date
-* Navigation to Add/Edit and Statistics
+- Displays daily totals  
+- Displays meals for current date  
+- Navigation to Add/Edit and Statistics  
 
-**AddMealActivity**
+#### AddMealActivity
 
-* Input form for meals
-* Supports both adding and editing
-* Includes cancel functionality
+- Input form for meals  
+- Supports adding and editing  
+- Includes cancel functionality  
 
-**StatisticsActivity**
+#### StatisticsActivity
 
-* Displays weekly, monthly, and yearly totals
-* Includes navigation back to home
+- Displays weekly, monthly, and yearly totals  
+- Includes navigation back to home  
 
 ---
 
@@ -92,17 +96,20 @@ Each meal tracks:
 
 The application uses a clean, modern design with:
 
-* Card-style sections for readability
-* Clearly labeled input fields with units (g, oz)
-* Scrollable layouts for accessibility
-* Consistent button styling
-* Minimal navigation complexity
+- Card-style sections for readability  
+- Clearly labeled input fields with units (g, oz)  
+- Scrollable layouts for accessibility  
+- Consistent button styling  
+- Minimal navigation complexity  
 
-### Design Goals
+---
 
-* Reduce user friction
-* Improve clarity of nutritional data
-* Provide fast data entry
+## Design Goals
+
+- Reduce user friction  
+- Improve clarity of nutritional data  
+- Provide fast data entry  
+- Maintain privacy-conscious data retention  
 
 ---
 
@@ -110,34 +117,36 @@ The application uses a clean, modern design with:
 
 Each meal includes:
 
-* Meal Name
-* Category (Breakfast, Lunch, Dinner, Snack)
-* Calories
-* Protein
-* Carbs
-* Sugar
-* Fat
-* Water Intake
-* Soda Intake
-* Date
+- Meal Name  
+- Category (Breakfast, Lunch, Dinner, Snack)  
+- Calories  
+- Protein  
+- Carbs  
+- Sugar  
+- Fat  
+- Water Intake  
+- Soda Intake  
+- Date  
 
 ---
 
 ## Data Storage Approach
 
-Currently implemented using:
+DailyDish uses:
 
-### SharedPreferences
+- SharedPreferences local storage  
+- Serialized meal data saved directly on device  
+- No cloud storage or external server communication  
 
-* Stores meals as serialized data
-* Lightweight and efficient for local storage
-* Supports persistence across sessions
+---
 
-### Future Upgrade Path
+## Data Retention Policy
 
-* SQLite database integration
-* Structured querying for analytics
-* Potential cloud sync (GCP integration)
+To improve privacy and reduce unnecessary long-term storage:
+
+- Meal history is retained for **30 days only**  
+- Records older than 30 days are automatically removed  
+- Users maintain short-term trend visibility while minimizing stored behavioral data  
 
 ---
 
@@ -145,23 +154,24 @@ Currently implemented using:
 
 The app follows key Android architecture principles:
 
-* Separation of concerns (Activities per feature)
-* Lifecycle-aware design
-* Scalable structure for future expansion
-* Clear UI-to-data flow
+- Separation of concerns  
+- Lifecycle-aware activity structure  
+- Modular feature design  
+- Clear UI-to-data flow  
 
 ---
 
 ## Wireframes vs Implementation
 
-Originally designed as a multi-screen planning system, the project evolved into a **fully functional daily tracking app**.
+Originally designed as a broader meal-planning system, the project evolved into a streamlined tracking and analytics application.
 
-### What Changed:
+### What Changed
 
-* Focus shifted from planning → tracking + analytics
-* Added detailed nutrition tracking
-* Implemented real-time statistics
-* Simplified navigation for usability
+- Focus shifted from planning → tracking/analytics  
+- Added detailed nutrition tracking  
+- Implemented statistics calculations  
+- Simplified navigation for usability  
+- Improved privacy/data handling strategy  
 
 ---
 
@@ -169,40 +179,47 @@ Originally designed as a multi-screen planning system, the project evolved into 
 
 ### Version 1.0 – Concept
 
-* Defined app idea
-* Established problem and solution
-* Planned features and structure
+- Defined app idea  
+- Established problem/solution  
+- Planned features and structure  
 
 ### Version 2.0 – Design
 
-* Created wireframes
-* Defined navigation and UI structure
-* Planned data model
+- Created wireframes  
+- Defined navigation and UI structure  
+- Planned data model  
 
 ### Version 3.0 – Implementation
 
-* Built full Android application
-* Implemented CRUD operations
-* Added persistent storage
-* Added nutritional tracking
-* Added statistics (weekly/monthly/yearly)
+- Built full Android application  
+- Implemented CRUD operations  
+- Added persistent storage  
+- Added nutritional tracking  
+- Added statistics  
 
 ### Version 4.0 – Current
 
-* Improved UI/UX design
-* Added cancel/home navigation
-* Refined layout and usability
-* Prepared GitHub integration
+- Improved UI/UX  
+- Added cancel/home navigation  
+- Refined layouts  
+- Implemented GitHub repository integration  
+
+### Version 5.0 – Privacy/Data Enhancement
+
+- Introduced 30-day retention model  
+- Limited long-term storage of behavioral data  
+- Improved privacy-conscious design philosophy  
 
 ---
 
 ## Future Enhancements
 
-* SQLite database implementation
-* Cloud sync using Google Cloud Platform (GCP)
-* User authentication
-* Recipe and grocery list integration
-* Data visualization (charts/graphs)
+Potential future enhancements include:
+
+- SQLite database implementation  
+- User authentication  
+- Recipe/grocery integration  
+- Data visualization (charts/graphs)  
 
 ---
 
@@ -214,4 +231,4 @@ https://github.com/JessiMarosi/SchoolRepo-AndroidApp
 
 ## Summary
 
-DailyDish demonstrates how application design, data management, and user experience must work together to create a functional mobile application. The project evolved from a conceptual design into a working system that applies real-world development practices, including data persistence, modular architecture, and user-focused design.
+DailyDish demonstrates how application design, data management, and user experience work together to create a functional mobile application. The project evolved from a conceptual design into a working system that applies real-world development practices, including modular architecture, local data persistence, privacy-conscious retention policies, and user-focused design.
