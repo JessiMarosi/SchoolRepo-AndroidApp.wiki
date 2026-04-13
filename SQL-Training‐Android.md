@@ -1,74 +1,68 @@
 # SQLite Training Guide (Using My DailyDish App)
 
+---
+
 ## Introduction
 
-For this project, I built an Android app called **DailyDish**, which helps users track meals, nutrition, and daily intake. While building it, I realized how important data storage really is, not just for saving data, but for making the app actually *useful*.
+For this project, I built an Android app called DailyDish, which helps users track meals, nutrition, and daily intake. Through development, I learned that data storage is a critical part of app design because apps must manage information efficiently while also protecting user data responsibly.
 
-This guide explains how databases (specifically SQLite) fit into Android development, using my app as a real example.
+This guide explains how databases fit into Android development using my app as a practical example.
 
 ---
 
 ## Why Databases Matter in App Design
 
-At a basic level, apps need to remember things. But once you go beyond simple storage, databases become critical.
+Apps need a way to remember and organize information.
 
-In my app, I am:
-- Tracking them by **date**
-- Calculating **daily totals**
-- Generating **weekly, monthly, and yearly statistics**
+In DailyDish, the app:
 
-That kind of functionality requires structured data.
+- Tracks meals by date  
+- Calculates daily totals  
+- Generates weekly/monthly/yearly statistics  
 
-Without a database (or database-like structure), you can’t:
-- Organize data properly  
-- Query it efficiently  
-- Scale your app later  
+Without structured data storage, this would not be possible.
+
+Databases help apps:
+
+- Organize data efficiently  
+- Query records quickly  
+- Scale for larger datasets  
+- Maintain structured relationships between information  
 
 ---
 
-## What I’m Using vs What I *Should* Use
+## Current Storage Method
 
-### Current Setup (What I built)
 Right now, my app uses:
-- `SharedPreferences` (simple local storage)
+
+- SharedPreferences local storage  
 
 This works because:
-- My app is still relatively small  
-- Data is lightweight  
-- It’s quick to implement  
+
+- The app is lightweight  
+- Data volume is small  
+- Storage needs are simple  
 
 ---
 
-### Future Upgrade (What I designed for)
-The app is structured so it can move to:
+## Why SQLite May Be Better Later
 
-**SQLite**
+SQLite is Android’s built-in relational database system.
 
-Why?
-- Better for structured data  
-- Supports queries (like “give me meals for this week”)  
-- Scales much better  
+Benefits include:
 
-This follows Android’s recommended approach for data storage.
-
----
-
-## SQLite Basics (Simple Explanation)
-
-SQLite is basically a **local database built into Android**.
-
-Think of it like an Excel sheet:
-- Rows = meals  
-- Columns = data (calories, protein, etc.)
+- Better structured querying  
+- Improved scalability  
+- Faster filtering/searching  
+- Easier analytics processing  
 
 ---
 
-## Example: My App’s Data Model
+## SQLite Example Table Structure
 
-If I convert my app to SQLite, I’d use a table like this:
+If my app moved to SQLite, the meals table could contain:
 
-Meals Table:
-- id (primary key)  
+- id  
 - name  
 - category  
 - calories  
@@ -80,105 +74,95 @@ Meals Table:
 - soda  
 - date  
 
-This lets me:
-- Pull meals by date  
-- Calculate totals  
-- Track trends over time  
-
 ---
 
-## CRUD Operations (How Apps Actually Work)
+## CRUD Operations
 
-Every app that uses data relies on CRUD:
+Most applications rely on CRUD:
 
 ### Create
-Add a meal
+Add a meal  
 
 ### Read
-Display meals (daily view, stats)
+Display saved meals/statistics  
 
 ### Update
-Edit a meal
+Edit a meal  
 
 ### Delete
-Remove a meal
+Remove a meal  
 
-In my app:
-- Add screen = Create  
-- Main screen = Read  
-- Edit button = Update  
-- Delete button = Delete  
+My app currently uses all four operations.
 
 ---
 
-## How UI (Wireframes) Connect to the Database
+## How Wireframes Connect to Databases
 
-This part clicked for me while building the app.
-
-Your UI actually **controls your database design**.
-
-### Example from my app:
-
-- **Add Meal Screen** → inserts data  
-- **Main Screen** → shows meals for *today*  
-- **Statistics Screen** → runs calculations over time  
-
-So before you even build the database, your wireframes already define:
-- what data you need  
-- how it’s grouped  
-- how it’s used  
-
----
-
-## Forensics + Databases (This Was Actually Interesting)
-
-Databases aren’t just for apps; they're also used in **digital forensics**.
-
-Why?
-
-Because they store:
-- structured data  
-- timestamps  
-- user behavior  
-
-In my app:
-- Every meal is tied to a **date**
-- Over time, that builds a **timeline**
-
-That means you could:
-- analyze habits  
-- detect patterns  
-- reconstruct behavior  
-
-That’s exactly what forensic analysis does, but just on a larger scale.
-
----
-
-## Where GCP Comes In
-
-Right now, everything is local, but if I wanted to scale this app:
-
-I could use **Google Cloud Platform (GCP)** to:
-- store data in the cloud  
-- sync across devices  
-- back up user data  
-- run analytics  
+UI planning directly affects database design.
 
 Example:
-- Replace local storage with **Firebase Firestore**
-- Let users log in and track meals across devices  
+
+- Add Meal Screen → creates records  
+- Main Screen → reads/display records  
+- Statistics Screen → analyzes stored records  
+
+This demonstrates how wireframes help define:
+
+- what data is needed  
+- how it is grouped  
+- how users interact with stored data  
+
+---
+
+## Privacy and Data Retention
+
+A key design consideration in app development is responsible data storage.
+
+For DailyDish:
+
+- Meal data is stored locally only  
+- No cloud/server transmission occurs  
+- Data is automatically removed after 30 days  
+
+This helps:
+
+- reduce unnecessary long-term storage  
+- improve user privacy  
+- minimize retained behavioral history  
+
+---
+
+## Forensics and Databases
+
+Databases are important in digital forensics because they preserve:
+
+- timestamps  
+- structured records  
+- user behavior history  
+
+In my app:
+
+- Meals are timestamped by date  
+- Usage creates behavioral records over time  
+
+This mirrors forensic principles where investigators use stored data to:
+
+- reconstruct timelines  
+- analyze habits  
+- detect patterns  
 
 ---
 
 ## Final Thoughts
 
-What I learned from this:
+What I learned:
 
-- Databases are not optional; they’re foundational  
-- UI design and data design are directly connected  
-- Planning for scalability early makes a huge difference  
+- Databases are foundational to app design  
+- UI and database structure are closely connected  
+- Planning storage architecture early improves scalability  
+- Responsible data retention is critical in secure development  
 
-My app started simple, but by structuring it correctly, it can easily evolve into something much more advanced.
+DailyDish currently uses lightweight storage but is structured for future database expansion if needed.
 
 ---
 
