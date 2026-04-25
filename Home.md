@@ -14,12 +14,12 @@ The app emphasizes ease of use while providing meaningful insights into short-te
 
 Meal tracking is often inconsistent due to complexity or poor design. DailyDish solves this by:
 
-- Providing a clean, simple interface  
+- Providing a clean interface  
 - Allowing fast meal entry  
 - Automatically calculating totals  
 - Organizing meals by date  
-- Limiting long-term data retention  
-- Adding lightweight personalization  
+- Limiting long-term data storage  
+- Adding personalization  
 
 ---
 
@@ -59,13 +59,13 @@ Each meal tracks:
 ### Daily Tracking
 
 - Displays current date  
-- Shows daily meals (newest first)  
-- Automatically calculates totals  
-- Includes personalized greeting  
+- Shows meals (newest first)  
+- Calculates totals  
+- Personalized greeting  
 
 ---
 
-### Statistics System
+### Statistics
 
 - Weekly totals  
 - Monthly totals  
@@ -85,8 +85,8 @@ Each meal tracks:
 
 ### Personalization
 
-- Displays “Welcome, [Name]”  
-- Personalizes notifications  
+- Welcome message with user name  
+- Personalized notifications  
 
 ---
 
@@ -95,8 +95,8 @@ Each meal tracks:
 Accessible via gear icon:
 
 - Edit username  
-- Toggle notifications on/off  
-- Select color themes  
+- Toggle notifications  
+- Select color theme  
 
 ---
 
@@ -107,24 +107,26 @@ Accessible via gear icon:
 - Green Fresh  
 - Rose Warm  
 
-Themes apply immediately and persist.
+Themes apply instantly and persist.
 
 ---
 
-### Notification System
+### Push Notification System
 
-- Daily reminders  
-- Android 13+ permission handling  
-- Personalized messages  
+- Daily push notification scheduled for **7:00 PM (user’s local time)**  
+- Android 13+ runtime permission handling  
+- Personalized messages using stored username  
+
+The timing aligns with end-of-day routines to encourage users to complete meal tracking before the day resets, improving consistency without being disruptive.
 
 ---
 
 ### UX Improvements
 
 - Delete confirmation dialog  
-- Automatic meal deselection  
+- Automatic deselection  
 - Improved layout alignment  
-- Standard Android icons  
+- Standard settings icon  
 - Consistent typography  
 
 ---
@@ -132,41 +134,22 @@ Themes apply immediately and persist.
 ## Application Structure
 
 ### MainActivity
-
-- Displays totals and meals  
-- Handles navigation  
-- Shows personalized greeting  
-
----
+Handles UI, totals, and navigation
 
 ### AddMealActivity
-
-- Add/edit meals  
-- Cancel functionality  
-
----
+Handles adding/editing meals
 
 ### StatisticsActivity
-
-- Displays aggregated data  
-
----
+Displays data summaries
 
 ### OnboardingActivity
-
-- First-time setup  
-
----
+Handles first-time setup
 
 ### SettingsActivity
-
-- Manages preferences  
-
----
+Handles user preferences
 
 ### ReminderReceiver
-
-- Handles notifications  
+Handles push notifications
 
 ---
 
@@ -174,7 +157,6 @@ Themes apply immediately and persist.
 
 - SharedPreferences  
 - Local device only  
-- No external servers  
 
 ---
 
@@ -182,41 +164,29 @@ Themes apply immediately and persist.
 
 - 30-day storage limit  
 - Automatic cleanup  
-- Privacy-focused design  
+- Privacy-focused  
 
 ---
 
 ## Design Philosophy
 
 - Simplicity over complexity  
-- Fast interaction flow  
-- Minimal friction  
+- Fast interaction  
 - Clean UI  
 - User-first design  
-
----
-
-## Evolution of Design
-
-Key improvements made during development:
-
-- Reduced UI clutter by moving settings off main screen  
-- Replaced repeated inputs with onboarding flow  
-- Simplified notifications to ON/OFF toggle  
-- Improved readability through alignment and font consistency  
-- Replaced non-standard icons with standard Android patterns  
-- Enabled real-time theme updates  
+- Features aligned with real-world behavior (e.g., 7 PM reminder timing)
 
 ---
 
 ## Summary
 
-DailyDish evolved from a basic meal tracker into a refined, user-focused Android application that demonstrates:
+DailyDish evolved into a polished Android application demonstrating:
 
 - Strong UI/UX design  
 - Clean architecture  
-- Practical Android development skills  
-- Thoughtful feature selection  
+- Practical development skills  
+- Thoughtful feature design  
+- Push notification implementation  
 - Privacy-conscious data handling  
 
-The final product reflects real-world application development practices with a focus on usability, performance, and maintainability.
+The final product reflects real-world mobile development practices focused on usability, performance, and maintainability.
