@@ -4,38 +4,41 @@
 
 ## Project Description
 
-DailyDish is a native Android application designed to help users track meals, nutrition, and daily dietary intake in a simple and structured way. The app focuses on ease of use while providing meaningful insights into short-term eating habits without unnecessarily storing excessive long-term personal data.
+DailyDish is a native Android application designed to help users track meals, nutrition, and daily dietary intake in a simple and structured way.
+
+The app emphasizes ease of use while providing meaningful insights into short-term eating habits without storing unnecessary long-term personal data.
 
 ---
 
 ## Problem Addressed
 
-Meal tracking is often inconsistent due to complexity, lack of structure, or poor user experience. DailyDish solves this by:
+Meal tracking is often inconsistent due to complexity or poor design. DailyDish solves this by:
 
 - Providing a clean, simple interface  
 - Allowing fast meal entry  
 - Automatically calculating totals  
 - Organizing meals by date  
-- Limiting long-term data retention for privacy  
+- Limiting long-term data retention  
+- Adding lightweight personalization  
 
 ---
 
 ## Platform
 
 - Native Android Application  
-- Developed using Android Studio  
-- Language: Java  
-- UI: XML Layouts  
+- Android Studio  
+- Java  
+- XML Layouts  
 
 ---
 
-## Core Functionality (Implemented)
+## Core Functionality
 
-### Meal Management (CRUD)
+### Meal Management
 
 - Add meals  
-- Edit existing meals  
-- Delete meals  
+- Edit meals  
+- Delete meals (with confirmation)  
 
 ---
 
@@ -44,20 +47,21 @@ Meal tracking is often inconsistent due to complexity, lack of structure, or poo
 Each meal tracks:
 
 - Calories  
-- Protein (g)  
-- Carbohydrates (g)  
-- Sugar (g)  
-- Fat (g)  
-- Water (oz)  
-- Soda (oz)  
+- Protein  
+- Carbs  
+- Sugar  
+- Fat  
+- Water  
+- Soda  
 
 ---
 
 ### Daily Tracking
 
-- Meals are stored by date  
-- Main screen displays current day only  
+- Displays current date  
+- Shows daily meals (newest first)  
 - Automatically calculates totals  
+- Includes personalized greeting  
 
 ---
 
@@ -69,166 +73,150 @@ Each meal tracks:
 
 ---
 
+## New Features & Enhancements
+
+### Onboarding System
+
+- One-time user setup  
+- Captures username  
+- Prevents repeated prompts  
+
+---
+
+### Personalization
+
+- Displays “Welcome, [Name]”  
+- Personalizes notifications  
+
+---
+
+### Settings System
+
+Accessible via gear icon:
+
+- Edit username  
+- Toggle notifications on/off  
+- Select color themes  
+
+---
+
+### Color Themes
+
+- Purple Classic  
+- Blue Calm  
+- Green Fresh  
+- Rose Warm  
+
+Themes apply immediately and persist.
+
+---
+
+### Notification System
+
+- Daily reminders  
+- Android 13+ permission handling  
+- Personalized messages  
+
+---
+
+### UX Improvements
+
+- Delete confirmation dialog  
+- Automatic meal deselection  
+- Improved layout alignment  
+- Standard Android icons  
+- Consistent typography  
+
+---
+
 ## Application Structure
 
-### Activities
+### MainActivity
 
-#### MainActivity
-
-- Displays daily totals  
-- Displays meals for current date  
-- Navigation to Add/Edit and Statistics  
-
-#### AddMealActivity
-
-- Input form for meals  
-- Supports adding and editing  
-- Includes cancel functionality  
-
-#### StatisticsActivity
-
-- Displays weekly, monthly, and yearly totals  
-- Includes navigation back to home  
+- Displays totals and meals  
+- Handles navigation  
+- Shows personalized greeting  
 
 ---
 
-## UI / UX Design
+### AddMealActivity
 
-The application uses a clean, modern design with:
-
-- Card-style sections for readability  
-- Clearly labeled input fields with units (g, oz)  
-- Scrollable layouts for accessibility  
-- Consistent button styling  
-- Minimal navigation complexity  
+- Add/edit meals  
+- Cancel functionality  
 
 ---
 
-## Design Goals
+### StatisticsActivity
 
-- Reduce user friction  
-- Improve clarity of nutritional data  
-- Provide fast data entry  
-- Maintain privacy-conscious data retention  
+- Displays aggregated data  
 
 ---
 
-## Data Model
+### OnboardingActivity
 
-Each meal includes:
-
-- Meal Name  
-- Category (Breakfast, Lunch, Dinner, Snack)  
-- Calories  
-- Protein  
-- Carbs  
-- Sugar  
-- Fat  
-- Water Intake  
-- Soda Intake  
-- Date  
+- First-time setup  
 
 ---
 
-## Data Storage Approach
+### SettingsActivity
 
-DailyDish uses:
-
-- SharedPreferences local storage  
-- Serialized meal data saved directly on device  
-- No cloud storage or external server communication  
+- Manages preferences  
 
 ---
 
-## Data Retention Policy
+### ReminderReceiver
 
-To improve privacy and reduce unnecessary long-term storage:
-
-- Meal history is retained for **30 days only**  
-- Records older than 30 days are automatically removed  
-- Users maintain short-term trend visibility while minimizing stored behavioral data  
+- Handles notifications  
 
 ---
 
-## Architecture Concepts (Jetpack Alignment)
+## Data Storage
 
-The app follows key Android architecture principles:
-
-- Separation of concerns  
-- Lifecycle-aware activity structure  
-- Modular feature design  
-- Clear UI-to-data flow  
+- SharedPreferences  
+- Local device only  
+- No external servers  
 
 ---
 
-## Wireframes vs Implementation
+## Data Retention
 
-Originally designed as a broader meal-planning system, the project evolved into a streamlined tracking and analytics application.
-
-### What Changed
-
-- Focus shifted from planning → tracking/analytics  
-- Added detailed nutrition tracking  
-- Implemented statistics calculations  
-- Simplified navigation for usability  
-- Improved privacy/data handling strategy  
+- 30-day storage limit  
+- Automatic cleanup  
+- Privacy-focused design  
 
 ---
 
-## Version Changelog
+## Design Philosophy
 
-### Version 1.0 – Concept
-
-- Defined app idea  
-- Established problem/solution  
-- Planned features and structure  
-
-### Version 2.0 – Design
-
-- Created wireframes  
-- Defined navigation and UI structure  
-- Planned data model  
-
-### Version 3.0 – Implementation
-
-- Built full Android application  
-- Implemented CRUD operations  
-- Added persistent storage  
-- Added nutritional tracking  
-- Added statistics  
-
-### Version 4.0 – Current
-
-- Improved UI/UX  
-- Added cancel/home navigation  
-- Refined layouts  
-- Implemented GitHub repository integration  
-
-### Version 5.0 – Privacy/Data Enhancement
-
-- Introduced 30-day retention model  
-- Limited long-term storage of behavioral data  
-- Improved privacy-conscious design philosophy  
+- Simplicity over complexity  
+- Fast interaction flow  
+- Minimal friction  
+- Clean UI  
+- User-first design  
 
 ---
 
-## Future Enhancements
+## Evolution of Design
 
-Potential future enhancements include:
+Key improvements made during development:
 
-- SQLite database implementation  
-- User authentication  
-- Recipe/grocery integration  
-- Data visualization (charts/graphs)  
-
----
-
-## GitHub Repository
-
-https://github.com/JessiMarosi/SchoolRepo-AndroidApp
+- Reduced UI clutter by moving settings off main screen  
+- Replaced repeated inputs with onboarding flow  
+- Simplified notifications to ON/OFF toggle  
+- Improved readability through alignment and font consistency  
+- Replaced non-standard icons with standard Android patterns  
+- Enabled real-time theme updates  
 
 ---
 
 ## Summary
 
-DailyDish demonstrates how application design, data management, and user experience work together to create a functional mobile application. The project evolved from a conceptual design into a working system that applies real-world development practices, including modular architecture, local data persistence, privacy-conscious retention policies, and user-focused design.
+DailyDish evolved from a basic meal tracker into a refined, user-focused Android application that demonstrates:
+
+- Strong UI/UX design  
+- Clean architecture  
+- Practical Android development skills  
+- Thoughtful feature selection  
+- Privacy-conscious data handling  
+
+The final product reflects real-world application development practices with a focus on usability, performance, and maintainability.
